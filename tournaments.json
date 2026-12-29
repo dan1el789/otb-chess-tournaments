@@ -1,0 +1,13 @@
+[{
+  "name":"BSGW-Open Erlangen"
+  "adresse":{
+    "street":"Langenaustraße 17", 
+    "city":"91058 Erlangen"
+  },
+  "date":{
+    "type":"easterDependend",
+    "begin":-9,
+    "duration":2
+  },
+  "description":"Ein Turnier für aufstrebende Spieler bis 2100 DWZ mit einem ründlichen Sonderpreis für den überraschendsten Sieg (DWZ-Differenz) - wer hier einen Auseinseitersieg schafft, hat gute Chancen auf ein Preisgeld!"
+}]
