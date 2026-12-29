@@ -9,5 +9,7 @@
     "begin":-9,
     "duration":2
   },
+  "rounds":5,
+  "time limit":"90min für 40 Züge + 30min für den Rest sowie 30s Inkrement pro Zug"
   "description":"Ein Turnier für aufstrebende Spieler bis 2100 DWZ mit einem ründlichen Sonderpreis für den überraschendsten Sieg (DWZ-Differenz) - wer hier einen Auseinseitersieg schafft, hat gute Chancen auf ein Preisgeld!"
 }]
